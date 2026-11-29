@@ -15,6 +15,15 @@ built with DRAFT, see that System's own `.draft/STATE.md`.
 *The composition cycle opens here: `[DRAFT-COMPOSE]`, sibling composition, and
 `draft-compose` built as a plain reader before any protocol is specified.*
 
+### Changed
+
+- **D2 names its three tools.** `dimensions/D2-conception.md` now names the GRAIN
+  schema (unit count unknown) before BIOPGE in `reached_by`, and SIMULATE in
+  `exit_to_D3` for contracts referencing each other. `METHOD.md` D2 process gains
+  the GRAIN schema in the gate step and SIMULATE as step 8. Clarification with no
+  change of meaning: both rules already stood in `DRAFT_tools/BIOPGE.md` and
+  `CATALOGUE.md`.
+
 ## [0.75.1] - 2026-11-16
 
 Patch, layout only: the `.draft/` folder. A patch by exception: the layout rule changes,
