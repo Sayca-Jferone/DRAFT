@@ -1,35 +1,62 @@
 # DRAFT TOOLS CATALOGUE
 
-Focal: GRAIN G0-G6 (skill `grain`). G span = grain read -> grain written.
-`?` = the world outside the System, or D0 whose grain is not ruled.
+DRAFT (where knowledge lives) x GRAIN (how fine it is, skill `grain`).
+A cell is a state. A tool is a footprint: the cells it reads, writes, judges.
+A transition (D0 -> D1) is not a place: it is a footprint on two dimensions.
 
-| Verb | Transition | Tool | Default | G span | Defined in |
+## Board: what each cell holds
+
+Read left to right, idea to use. Play from anywhere: columns rank cost, not order.
+
+| G | D0 ideas | D1 rules | D2 logic | D3 thing | D4 use |
 |---|---|---|---|---|---|
-| Discover | ? -> D0 | PROBE | - | ? -> G6 | PROBE.md, software instance skill `api-probe` |
-| Register | D0 -> D1 | FRAME | yes | ? -> G0-G1 | FRAME.md, head of SRS-FMBOA.template.md |
-| Register | D0 -> D1 | FMBOA | yes | ? -> G3 | FMBOA.md + SRS-FMBOA.template.md |
-| Articulate | D1 -> D2 | GRAIN schema | - | G3 -> G1-G2 | skill `grain`, references/topology.md |
-| Articulate | D1 -> D2 | BIOPGE | yes | G3 (G2) -> G4, G1 global view | BIOPGE.md |
-| Fabricate | D2 -> D3 | SIMULATE | - | G4 -> G4 | SIMULATE.md |
-| Fabricate | D2 -> D3 | AUDIT | yes | G4 -> G5 read, G6 run | AUDIT.md |
-| Track | D3 -> D4 | STRESS-TEST | yes | G5 -> G6 | STRESS-TEST.md, software instance skill `stress-gate` |
-| Ascend | D4 -> next Version or fork | VERSION ASCENSION | yes | G6 -> G0 | VERSION-ASCENSION.md, first definition |
+| G0 purpose | R ideas, analogies | F Purpose | P | P README first line | R perceived purpose |
+| G1 silhouette | R sketches, outlines | F Silhouette | P global view | P role sentence per unit | R real uses |
+| G2 topology | R block drafts | X topology | P block map, in extensions/ | P code map | R where it rubs |
+| G3 requirement | R subject clauses | **A rules** | P Covers references | X rule hidden in code | R violated expectation |
+| G4 contract | R existing contracts | X solution | **A contracts** | X contract leak | R contract failing in use |
+| G5 substrate | R injected prior code | X code | X code | **A substrate** | R user patch, never applied |
+| G6 execution | R probe findings, previous runs | X run | X run, thrown away | **A runs, tests** | **A feedback, logs** |
 
-## Map: what each cell holds
+| Mark | Cell holds |
+|---|---|
+| A | anchor: the authoritative artefact |
+| F | frame: the head of D1, written by FRAME |
+| P | projection, no authority (skill `grain`) |
+| R | raw intake, any grain (D0, D4) |
+| X | out of place (HARD_RULE 11): finer than the anchor (D1 G4-G6, D2 G5-G6), or owned by another dimension (D1 G2, D3 G3-G4) |
 
-One grid, dimensions and their entry transitions. Source of the layout:
-author's table "GRAIN x DRAFT", 2026-11-15.
+## Footprints: what each tool covers
 
-| G | ? => D0 + D0 | D0 => D1 | D1 | D1 => D2 | D2 | D2 => D3 | D3 | D3 => D4 | D4 | D4 => next |
-|---|---|---|---|---|---|---|---|---|---|---|
-| G0 | R ideas, analogies | T FRAME Purpose | F frame Purpose | - | P | - | P README first line | - | R perceived purpose | T VA verdict per P claim |
-| G1 | R sketches, outlines | T FRAME Silhouette | F frame Silhouette | T GRAIN schema L0 | T BIOPGE global view | - | P one role sentence per unit | - | R real uses | T VA verdict per S claim, orphans |
-| G2 | R block drafts | - | X a topology is not a rule | T GRAIN schema L1 | T GRAIN schema, extensions/ | - | P code map | - | R where it rubs | traversed |
-| G3 | R subject clauses | T FMBOA | A SRS-FMBOA | T reads SRS | P Covers references | - | X rule hidden in code | - | R violated expectation | traversed |
-| G4 | R existing contracts | - | X solution in rules | T BIOPGE | A SLB-BIOPGE | T SIMULATE, AUDIT reads | X contract leak | - | R contract failing in use | traversed |
-| G5 | R injected prior code | - | X code in rules | - | X code in logic | T AUDIT read verdict | A substrate | T STRESS-TEST reads | R user patch, never applied | traversed |
-| G6 | T PROBE, previous runs | - | X run in rules | - | X SIMULATE run thrown away | T AUDIT run verdict | A runs, tests | T STRESS-TEST | A feedback, logs | T VA reads evidence |
+`r` reads, `W` writes, `V` judges. A tool may cover several G and several D.
+`.` = not touched. World = outside the System.
 
-A anchor. T tool. F frame (FRAME, head of D1). R raw intake, any grain
-(D0, D4). P projection with no authority (skill grain), never a DRAFT tool.
-X out of sense: finer than the anchor (HARD_RULE 11). VA VERSION ASCENSION.
+| Tool | World | D0 | D1 | D2 | D3 | D4 |
+|---|---|---|---|---|---|---|
+| PROBE | r | W G6 | . | . | . | . |
+| FRAME | . | r G0-G6 | W G0-G1 | . | . | . |
+| FMBOA | . | r G0-G6 | r G0-G1, W G3 | . | . | . |
+| GRAIN schema | . | r G0-G6 | r G0-G1, r G3 | W G1-G2 | . | . |
+| BIOPGE | . | . | r G0-G1, r G3 | r G2, W G1, W G3-G4 | . | . |
+| SIMULATE | . | . | r G3 | r G4, W G4, V G4 | . | . |
+| AUDIT | . | . | . | r G1, r G3-G4 | r G5-G6, V G5-G6 | . |
+| STRESS-TEST | r | . | . | r G4 | r G5, V G6 | . |
+| VERSION ASCENSION | . | W G0-G1, next Version or fork | r G0-G1, V G0-G1 | . | r G6, optional | r G0-G6 |
+
+A tool never writes an X cell. Where a finding is repaired:
+draft-concept/PROPAGATION.md.
+
+## Transitions
+
+| Verb | Transition | Tool | Default | Defined in |
+|---|---|---|---|---|
+| Discover | ? -> D0 | PROBE | - | PROBE.md, software instance skill `api-probe` |
+| Register | D0 -> D1 | FRAME | yes | FRAME.md, head of SRS-FMBOA.template.md |
+| Register | D0 -> D1 | FMBOA | yes | FMBOA.md + SRS-FMBOA.template.md |
+| Articulate | D1 -> D2 | GRAIN schema | - | skill `grain`, references/topology.md |
+| Articulate | D1 -> D2 | BIOPGE | yes | BIOPGE.md |
+| Fabricate | D2 -> D3 | the craft of the domain | - | no DRAFT tool: coding, welding, writing |
+| Fabricate | D2 -> D3 | SIMULATE | - | SIMULATE.md |
+| Fabricate | D2 -> D3 | AUDIT | yes | AUDIT.md |
+| Track | D3 -> D4 | STRESS-TEST | yes | STRESS-TEST.md, software instance skill `stress-gate` |
+| Ascend | D4 -> next Version or fork | VERSION ASCENSION | yes | VERSION-ASCENSION.md, first definition |
