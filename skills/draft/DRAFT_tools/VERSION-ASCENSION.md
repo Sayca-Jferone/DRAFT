@@ -15,6 +15,9 @@ output:  one dated entry in D0_IDEATION.md of the next Version, "ascension
          v<X.Y.Z>". never an edit of D1 or D2: D4 never bypasses them
          (PROPAGATION). or, on a fork, the D0 of a new System
 grain:   G6 -> G0
+external_holder: no ascension. an external Matrix follows the versions its
+         authors publish: a new published version opens a new Matrix, its
+         D0 fed by the previous one (draft-concept/EXTERNAL-SYSTEMS.md)
 ```
 
 ```yaml

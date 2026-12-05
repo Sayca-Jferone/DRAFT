@@ -406,3 +406,48 @@ procedure:
 not_in_this_delta: categories, core columns, states, FRAME claims,
                    every other tool. transported verbatim.
 ```
+
+## Delta 0.75.2 -> 0.76.0
+
+```yaml
+nature: minor by exception, major in kind: DRAFT stays in 0.x. the Matrix
+        definition widens and the dimension percentages go. every
+        existing Matrix is an authors' Matrix by default, so
+        nothing it holds changes meaning. migrating buys the removal of a
+        frozen figure, never correctness.
+origin: first external case, 2026-12-05: an open-source emulator received as
+        a zip from a third-party channel. the method had no place for a
+        Matrix its holder did not author. the percentage removal was asked
+        by the owner repeatedly and never carried out: since 0.69.0 it had
+        defined the internal class, and 0.73.0 and 0.73.1 only weakened it.
+changes:
+  1_matrix_definition: "the contained work plan of one System Version, held
+                    by one holder, produced or known in full or in part".
+                    GLOSSARY Matrix, holder, known.
+  2_holder:         PASSPORT DRAFT-holder (authors | external, absent =
+                    authors), DRAFT-frame, DRAFT-provenance. one Matrix per
+                    Version AND per holder (REPO-LAYOUT rule_one_per_holder)
+  3_percentages_removed: no D1/D2/D3 figure, authored or derived. STATE.md
+                    loses "## Figures"; Reserves say what keeps a dimension
+                    from closing; falling_pct becomes reopening. the internal
+                    class is "bounded, closes", read from exit gates and
+                    entry STATE
+  4_known:          optional FMBOA column and BIOPGE row Known, a PROBE
+                    status. owed in an external Matrix and on inferred items
+  5_external_systems: draft-concept/EXTERNAL-SYSTEMS.md. exposure, the
+                    D4 | D3 reverse-engineering boundary, intake gate,
+                    people. PROPAGATION external_holder: knowledge errors.
+                    VERSION ASCENSION: no ascension for an external holder
+procedure:
+  1. STATE.md: delete "## Figures" and its block. move `updated` into
+     "## Reserves". reword each reserve from "below 100" to what keeps the
+     dimension from closing. drop counts-what.
+  2. a tracker-based Matrix: delete any D1-D3 figure kept in the tracker or
+     the PASSPORT.
+  3. PASSPORT: nothing owed. DRAFT-holder absent reads as authors.
+  4. set the DRAFT v. cell and PASSPORT DRAFT-version to 0.76.0.
+  5. verify: zero hits for a dimension percentage under .draft/. every
+     reserve and every session entry transported.
+not_in_this_delta: categories, core columns, states, every tool's steps,
+                   the dimensions and their verbs. transported verbatim.
+```

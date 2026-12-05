@@ -25,6 +25,20 @@ stop_condition: all 5 re-synchronised, or Version explicitly closed.
 ```
 
 ```yaml
+external_holder:
+  amendment: 0.76.0, 2026-12-05.
+  nature: every error found in an external Matrix is an error of KNOWLEDGE.
+          the System is not at fault: the holder's inference is.
+  D3 contradicts an inferred D2: reclassify the D2 item, lower its Known
+          status, record the evidence. never "amend the System"
+  D3 contradicts an inferred D1: same, at D1, then recheck D2
+  authors publish a D1 or D2 fact: the inferred item becomes VERIFIED or is
+          replaced by the published one. recheck what rested on it
+  new published version: not a mutation of this Matrix. a new Matrix
+          (DRAFT_tools/VERSION-ASCENSION.md external_holder)
+```
+
+```yaml
 substrate_replaced:
   amendment: 0.73.1, 2026-10-29, from tree_nity (C++ to Go, the whole code).
   trigger: the language or the stack of the substrate changes.

@@ -1,6 +1,6 @@
 # Glossary
 
-> Version: `DRAFT v0.75.2`
+> Version: `DRAFT v0.76.0`
 
 > Source of truth: [`METHOD.md`](METHOD.md). Every entry below is extracted from it (or
 > from [`skills/draft/`](skills/draft/) where METHOD.md has no
@@ -36,8 +36,13 @@ Source: [`METHOD.md`](METHOD.md), `### a) "DRAFT" definition`.
 ## DRAFT Matrix (of a System)
 
 > DRAFT is the method : one, invariant, versioned in its own right.
-> The DRAFT Matrix of a System is an instance of it, carried by one precise versioned
-> individual, and materialised by that System's .draft/ folder.
+> The DRAFT Matrix of a System is the contained work plan of one System Version : an
+> instance of the method, held by one holder, and materialised by that holder's .draft/
+> folder. It may be produced or known in full, or only in part.
+>
+> The holder is the System's authors, by default, or anyone outside them : an external
+> holder. One Matrix per Version and per holder. An external Matrix never has authority
+> over the authors' one. See [EXTERNAL SYSTEMS].
 >
 > The method contains ; the Matrix is possessed.
 
@@ -49,6 +54,8 @@ repository, the DRAFT method, the DRAFT protocol.
 
 The distinction is load-bearing for [mutation](#mutation): DRAFT does not change when a
 System moves from v1 to v2 - that System's own Matrix does.
+
+See [External System, holder, Known](#external-system-holder-known) (since v0.76.0).
 
 ---
 
@@ -95,15 +102,14 @@ applying newer rules to an older Matrix is the one at fault.
 
 ## Internal and external dimensions
 
-> D1, D2, D3 are internal: bounded by the System, therefore measurable, therefore
-> carrying a percentage. They can be completed.
+> D1, D2, D3 are internal: bounded by the System, therefore they can be closed. Where
+> one stands is read from its exit gate and from the `STATE` of its entries.
 > D0 and D4 are external: incoming matter and lived experience, outside the System's
-> control. They float permanently and carry no percentage at all.
+> control. They float permanently and never close.
+>
+> No dimension carries a percentage (removed in v0.76.0).
 
-Source: [`METHOD.md`](METHOD.md), `### Internal and external dimensions`.
-
-This is why D0 and D4 have no row in the [state block](#statemd): an external dimension
-carries no figure.
+Source: [`METHOD.md`](METHOD.md), `#### b) Internal (D1/2/3) and external (D0/4) dimensions`.
 
 ---
 
@@ -391,7 +397,9 @@ Source: [`METHOD.md`](METHOD.md), `[HARD_RULES]`.
 Static reference for a System: name, version, type, description, authors, contributors,
 license, protocols followed, **visibility** (`GIT-visibility`, declared intent), the DRAFT
 version the Matrix obeys (`DRAFT-version`) and, optionally, the one that first wrote it
-(`DRAFT-created-with`), substrate (language, package manager, invocation, entry points).
+(`DRAFT-created-with`), who holds the Matrix (`DRAFT-holder`, since v0.76.0, with
+`DRAFT-frame` and `DRAFT-provenance` for an external holder), substrate (language,
+package manager, invocation, entry points).
 Since v0.73.0 a yaml body in three passport blocks, under the generic title
 `# SYSTEM PASSPORT`. Structure defined in full in [`METHOD.md`](METHOD.md),
 `PASSPORT.md System identity record`.
@@ -466,12 +474,12 @@ back-reference.
 > This file MUST be updated before any commit+push and at the end of any work session.
 > Lean dashboard, and a snapshot only: nothing accumulates here.
 
-Living reference tracking, per System, in four typed state blocks under the generic title
-`# SYSTEM STATE`: **figures** (`D1`, `D2`, `D3`, authored integers; D0 and D4 external,
-no row), **reserves** (what holds each figure below 100, and the normative
-`not-verified`: what the figure does not prove), **propagation** and **sessions**, both
-keyed by date. Open items live in [`PENDING.md`](#pendingmd), identity in
-[`PASSPORT.md`](#passportmd). Structure defined in full in [`METHOD.md`](METHOD.md),
+Living reference tracking, per System, in three typed state blocks under the generic
+title `# SYSTEM STATE`: **reserves** (what keeps each internal dimension from closing, and
+the normative `not-verified`: what the Matrix does not prove), **propagation** and
+**sessions**, both keyed by date. The D1-D3 **figures** were removed in v0.76.0.
+Open items live in [`PENDING.md`](#pendingmd), identity in [`PASSPORT.md`](#passportmd).
+Structure defined in full in [`METHOD.md`](METHOD.md),
 `STATE.md Living reference`. Replaces the optional `DRAFT-STATE` block and the derived
 `overall` of v0.69.0 to v0.71.0.
 
@@ -537,6 +545,28 @@ Source: [`METHOD.md`](METHOD.md), `[HERITAGE]`.
 > regardless of framing.
 
 Source: [`METHOD.md`](METHOD.md), `[ETHICS]`.
+
+---
+
+## External System, holder, Known
+
+Since v0.76.0. A Matrix is held by its System's **authors** (default) or by an
+**external holder**: one Matrix per Version and per holder, and an external Matrix never
+has authority over the authors' one. A dimension belongs to a Matrix, not to an object: a
+binary is D3 output in its authors' Matrix, and enters an external Matrix at D0.
+
+**Known** is how an item is known: an item its holder authored carries nothing, an
+inferred item carries a PROBE status (`VERIFIED`, `PROBABLE`, `TO PROBE`, `BLOCKED`,
+`EXCLUDED`). An inferred item is never `VERIFIED` unless its authors published it.
+
+**Reverse engineering** is forcing access to the D3 of a System whose authors expose only
+its D4. It requires a named frame (licence, terms, or a legal exception), else it stops.
+External material passes an intake gate (provenance, lawful holding, frame, exclusions,
+exposure, integrity). The people behind a System are outside its scope: no identity
+inference, no profiling.
+
+Source: [`METHOD.md`](METHOD.md), `[EXTERNAL SYSTEMS]`, and
+[`skills/draft/draft-concept/EXTERNAL-SYSTEMS.md`](skills/draft/draft-concept/EXTERNAL-SYSTEMS.md).
 
 ---
 

@@ -2,7 +2,7 @@
 
 ### Dense research paper about DRAFT method
 
-> Version: `DRAFT v0.75.2` | 2026-11-23
+> Version: `DRAFT v0.76.0` | 2026-12-05
 
 > Author: `@sayca-jferone` | [Sayca Jason FERONE](https://github.com/Sayca-Jferone) | <legal@saycalabs.com>
 
@@ -65,8 +65,13 @@ Within DRAFT, you can create ; audit ; build ; retro-engineer... everything. Any
 
 ```txt
 DRAFT is the method : one, invariant, versioned in its own right.
-The DRAFT Matrix of a System is an instance of it, carried by one precise versioned
-individual, and materialised by that System's .draft/ folder.
+The DRAFT Matrix of a System is the contained work plan of one System Version : an
+instance of the method, held by one holder, and materialised by that holder's .draft/
+folder. It may be produced or known in full, or only in part.
+
+The holder is the System's authors, by default, or anyone outside them : an external
+holder. One Matrix per Version and per holder. An external Matrix never has authority
+over the authors' one. See [EXTERNAL SYSTEMS].
 
 The method contains ; the Matrix is possessed.
 
@@ -226,10 +231,13 @@ is not a failure - going back is going cheaper.
 
 ---
 
-- **D1, D2, D3 are internal**: bounded by the System, therefore measurable, therefore
-  carrying a percentage. They can be completed.
+- **D1, D2, D3 are internal**: bounded by the System, therefore they can be closed.
+  Where one stands is read from its exit gate and from the `STATE` of its entries.
 - **D0 and D4 are external**: incoming matter and lived experience, outside the System's
-  control. They float permanently and **carry no percentage at all**.
+  control. They float permanently and never close.
+
+**No dimension carries a percentage** (removed in v0.76.0). A figure authored once froze
+while the Matrix moved, and was read with confidence because it was a number.
 
 **Absolute rule:** no production without a D0 rich enough to feed a coherent D1. A System
 whose idea is still too vague produces nothing - not a partial D1, nothing.
@@ -274,7 +282,8 @@ v3/
 
 **`v1/` is an illustration, not a norm.** The Version boundary can be carried by a
 folder (`v1/`, `v2/`), by a git branch, or by nothing at all when a System keeps one
-single living Version. Only two things are normative: one Matrix per Version, and
+single living Version. Only two things are normative: one Matrix per Version (and per
+holder, see [EXTERNAL SYSTEMS]), and
 `PASSPORT.md` `System-version` naming that Version. Pick one carrier, declare it in the
 Passport, and never mix two in the same repository - with both present, a reader cannot
 tell which one holds the Version.
@@ -401,8 +410,10 @@ per category, each inside a `<details>` whose summary carries the category descr
 | `Source` | Where the requirement comes from - page, section, or derivation |
 
 These seven columns are the core: always present, always in this order. A file may
-declare optional columns (Decision, Reasoning, Kind, Pts...), inserted between `Test`
-and `Source`, kept verbatim by a reader.
+declare optional columns (Decision, Reasoning, Kind, Pts, Known...), inserted between
+`Test` and `Source`, kept verbatim by a reader. `Known` (since v0.76.0) carries how an
+inferred entry is known, a PROBE status: owed on every entry of an external Matrix, empty
+on an entry its holder authored.
 
 There is **no cost flag column**. Fatal is what M means: a non-fatal M row is a
 misfiled B. Contested is what A means: the contested row cites its A id in `Source`.
@@ -420,7 +431,8 @@ misfiled B. Contested is what A means: the contested row cites its A id in `Sour
 **No derived value is written.** Counts, exception lists, D2/D3 propagation columns and
 coverage are computed by a reader on read. A stored projection drifts from its source:
 in the Inception Matrix, 12 dashboard rows out of 17 disagreed with their source at the
-third conformity pass. A dimension percentage stays authored, in `STATE.md`.
+third conformity pass. No dimension percentage exists, authored or derived (since
+v0.76.0).
 
 Size switches features on, the form stays one. Past fifty entries, the file splits in
 two collapsed parts, Normative (full text) and Decisions (reasoning behind O and A).
@@ -471,7 +483,7 @@ still in D0/D1.
 
 | Dimension | Tool | System name | System v. | Author | DRAFT v. | File refresh |
 |---|---|---|---|---|---|---|
-| `D1 Condition` | `FMBOA` | `[name]` | `[X.Y.Z]` | `[author]` | `0.75.2` | [YYYY-MM-DD] |
+| `D1 Condition` | `FMBOA` | `[name]` | `[X.Y.Z]` | `[author]` | `0.76.0` | [YYYY-MM-DD] |
 
 <details><summary>Sources</summary>
 
@@ -579,9 +591,10 @@ or `[ASSUMED]` + rationale.)
 ```
 
 The six fields `Boundary` to `Errors` are the contract, so the body is a **vertical
-table** whose first column is named `BIOPGE`. `Tag`, `Covers` and `Delivers` are
-recognised optional rows. `@id` is a required dependency, `@id?` an anticipated one;
-a reference to no block is reported by a reader, never a parse failure.
+table** whose first column is named `BIOPGE`. `Tag`, `Covers`, `Delivers` and `Known`
+(a PROBE status, owed on an inferred contract) are recognised optional rows. `@id` is a
+required dependency, `@id?` an anticipated one; a reference to no block is reported by a
+reader, never a parse failure.
 
 </details>
 
@@ -612,7 +625,7 @@ a reference to no block is reported by a reader, never a parse failure.
 
 | Dimension | Tool | System name | System v. | Author | DRAFT v. | File refresh |
 |---|---|---|---|---|---|---|
-| `D2 Conception` | `BIOPGE` | `[name]` | `[X.Y.Z]` | `[author]` | `0.75.2` | [YYYY-MM-DD] |
+| `D2 Conception` | `BIOPGE` | `[name]` | `[X.Y.Z]` | `[author]` | `0.76.0` | [YYYY-MM-DD] |
 
 ## GLOBAL VIEW (optional, recommended if >=4 interfaces)
 
@@ -652,6 +665,10 @@ a reference to no block is reported by a reader, never a parse failure.
 The substrate is whatever the System is made of: source code, a physical
 build, an organizational rollout, a manual process. D3 is where the D2
 contract stops being an abstract plan and starts existing.
+
+For an external holder, D3 is read only: a pointer to the published substrate, or a
+reconstruction marked hypothetical. No fix, no build: the substrate is not theirs
+(see [EXTERNAL SYSTEMS]).
 
 #### Critical rule : formal vs logic error
 
@@ -898,31 +915,21 @@ linked files, identity in `PASSPORT.md`.
 **A tracker may replace `STATE.md` and `PENDING.md`** (since v0.73.1). When issues, pull
 requests or a project board already carry progress and decisions, the two files duplicate them
 and drift. Name the tracker in the passport (`Dev-tracker`), move every open item there first,
-then drop the files; history stays in git. The authored D1-D3 percentages are optional: write
-them only if a reader consumes them.
+then drop the files; history stays in git.
 
 ````markdown
 # SYSTEM STATE
 
-## Figures
-
-```yaml
-D1: [0-100]
-D2: [0-100]
-D3: [0-100]
-updated: [YYYY-MM-DD]
-```
-
 ## Reserves
 
 ```yaml
+updated: [YYYY-MM-DD]
 D1:
-  - "[what holds D1 below 100]"
+  - "[what keeps D1 from closing]"
 D3:
-  - "[what holds D3 below 100]"
-counts-what: "[what the figures count]"
-verified-by: "[the check that earned them]"
-not-verified: "[what the figures do NOT prove]"
+  - "[what keeps D3 from closing]"
+verified-by: "[the check that earned what is closed]"
+not-verified: "[what the Matrix does NOT prove]"
 ```
 
 ## Propagation
@@ -939,21 +946,19 @@ not-verified: "[what the figures do NOT prove]"
 ```
 ````
 
-**Figures.** `D1` to `D3` are bare integers, authored, never derived. D0 and D4 are
-external: they float, never close, and carry **no row**. On an internal dimension a
-missing row means *not eligible yet*, which is not `0`, *eligible, nothing done*. A reader
-renders a missing figure as `-`, never as `0%`. `overall` was removed in v0.72.0: a
-weighted mean of authored figures informed no decision.
+**No figures** (since v0.76.0). The D1-D3 percentages are removed: authored once, they
+froze while the Matrix moved, and a frozen figure is read with confidence because it is a
+number. `overall`, their weighted mean, went first, in v0.72.0. Where an internal
+dimension stands is read from its exit gate and from the `STATE` of its entries.
 
-**Reserves** say what holds each figure below 100. The figure says how far; the reserve
-says what is in the way. **`not-verified` is normative**: a figure earned against a test
-double, a stub or a sample is not the same fact as one earned against the real thing, and
-the number alone cannot tell them apart.
+**Reserves** say what keeps each internal dimension from closing. **`not-verified` is
+normative**: a result earned against a test double, a stub or a sample is not the same
+fact as one earned against the real thing.
 
-**Percentages can fall.** Injecting D0 or D4 material into D1 lowers D1, because the truth
-it must cover has grown; enriching D0 alone changes nothing. The fall cascades to D2 and
-D3 by **re-verification, never by recomputation**. A falling percentage is the measure
-becoming honest about a System that just got bigger.
+**A dimension can reopen.** Injecting D0 or D4 material into D1 reopens D1, because the
+truth it must cover has grown; enriching D0 alone changes nothing. The reopening cascades
+to D2 and D3 by **re-verification of their entries, never by recomputation**. It is the
+Matrix becoming honest about a System that just got bigger.
 
 **No header block**: the yaml body already identifies the file (see *DRAFT files
 frontmatter*). The generic title never drifts from the facts.
@@ -998,6 +1003,9 @@ DRAFT-license: Apache 2.0
 DRAFT-repository: "git@github.com:sayca-jferone/DRAFT.git"
 DRAFT-configuration:
     - show-only: ["PASSPORT.md", "PENDING.md", "STATE.md", D1, D2]
+DRAFT-holder: [authors | external]
+DRAFT-frame: "[external only: licence or terms allowing the analysis, SPDX id]"
+DRAFT-provenance: "[external only: where and when the material was obtained]"
 ```
 
 ## Production
@@ -1021,6 +1029,7 @@ Entry-points: ["[verb]"]
 | Values | the value alone. The reasoning behind it belongs to the D1 entry that settled it |
 | Method version | `DRAFT-version` is the version the Matrix obeys today. `DRAFT-created-with`, optional, the one that first wrote it. A Matrix outlives the method version that made it |
 | Substrate | BIOPGE never leaks into the substrate: contracts live in `.draft/D2_SLB-BIOPGE.md`, not in code |
+| Holder | `DRAFT-holder` (since v0.76.0): `authors` or `external`, absent = `authors`. `external` requires `DRAFT-frame` and `DRAFT-provenance`, and its `System-version` is the one the authors published |
 
 </details>
 
@@ -1074,6 +1083,11 @@ when the Version is explicitly closed (see STATE.md, or the declared tracker).
 decision in D1; states resting on a run fall back to settled; D2 keeps the contracts and
 rewrites its unit pointers; the D3 audit is replayed in full on the new substrate. The old
 Matrix stays in git history.
+
+**In an external Matrix** (since v0.76.0) every error is an error of *knowledge*: the
+holder's inference is at fault, never the System. A D3 fact contradicting an inferred D2 or
+D1 item reclassifies that item and lowers its `Known` status; a fact the authors publish
+replaces the inference. A new published version is not a mutation: it opens a new Matrix.
 
 </details>
 
@@ -1142,6 +1156,57 @@ child Systems."
 
 ---
 
+## EXTERNAL SYSTEMS
+
+<details>
+<summary>Click to expand</summary>
+
+Since v0.76.0. A Matrix may be held by someone other than the System's authors: an
+**external holder**. A dimension belongs to a Matrix, not to an object: a binary is D3
+output in its authors' Matrix, its behaviour in use is their D4, and in an external Matrix
+of the same System both enter at D0 and are classified from there. An external System is
+not a child: no PASSPORT registration, no shared propagation scope.
+
+**What the authors expose** decides what the external holder reads, and the default
+`Known` status of what is classified from it:
+
+| Exposed by the authors | Read | Default `Known` |
+| --- | --- | --- |
+| D1 or D2 published (rules, specs, contracts) | stated, nothing to infer | `VERIFIED` |
+| D3 published (source under a licence) | HOW read, WHY inferred | HOW `VERIFIED`, WHY `PROBABLE` |
+| D4 only (closed binary, service, product) | behaviour; D2/D1 inferred | `PROBABLE`, `TO PROBE` |
+| D3 reconstructed (decompiled, disassembled) | hypothetical substrate | `PROBABLE`, local `VERIFIED` |
+
+An inferred item is never `VERIFIED` unless its authors published it. An authors' Matrix
+may be partial too - a legacy System whose D2 was lost - and its inferred items carry
+`Known` the same way.
+
+**Per dimension**, the external holder runs D0 through an intake gate, D1 and D2 as usual
+with `Known` owed, D3 read only, and D4 as their own observation. Versions follow the ones
+the authors publish: no ascension.
+
+**The D4 | D3 boundary.** Reverse engineering is forcing access to the D3 of a System
+whose authors expose only its D4. Observing D4 is observation; reading a published D3 is
+reading. Crossing D4 | D3 on a closed System requires a named frame - the authors' licence
+or terms, or a legal exception of the jurisdiction in force (France: CPI art. L122-6-1,
+III for observation, IV for decompilation, interoperability only). No frame: stop, the
+fact is recorded `BLOCKED`. [ETHICS] prevails whatever the frame.
+
+**Intake gate**, before any classification of external material: provenance (dated;
+unknown stops), lawful holding (unknown counts as no), frame (named), exclusions (parts
+the frame does not cover, kept out), exposure, and integrity (material from a secondary
+channel is compared to the authors' own publication, never run). On failure: quarantine,
+no analysis, the case recorded in D0. What the Matrix republishes follows the frame,
+copyleft included.
+
+**People.** The authors' stated intent, rules, governance and published names or
+pseudonyms are recorded as published. Inferring the real identity behind a pseudonym, or
+profiling a person, is never done: the people behind a System are outside its scope.
+
+</details>
+
+---
+
 ## BASIC HARD RULES
 
 <details>
@@ -1200,6 +1265,9 @@ DRAFT is a formal method. Neutral tool, not neutral usage.
 Auditing a System's logic (D2/D3) to document, understand, or improve it
 within its provider's terms is legitimate use. Auditing it to bypass its
 safeguards is not, regardless of framing.
+
+Forcing a closed System's D3 from its D4 is reverse engineering: see the boundary, the
+intake gate and the people rule in [EXTERNAL SYSTEMS].
 
 This is effective whatever the type of agent applying DRAFT : Human, Artificial, Any type.
 

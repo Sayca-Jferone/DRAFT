@@ -55,5 +55,5 @@ rule_method_vers_required: NORMATIVE since v0.70.0. `DRAFT v.` is MANDATORY in
 
 rule_no_derived_values: NORMATIVE since v0.72.0. a header carries identity and
     method values only. a value restating the body - a count, a list, a gate,
-    a mean of percentages - is not written: the reader derives it.
+    a mean - is not written: the reader derives it.
 ```

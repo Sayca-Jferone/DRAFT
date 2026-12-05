@@ -2,7 +2,16 @@
 
 ```yaml
 DRAFT:      the method. one, invariant, versioned in its own right. never possessed.
-Matrix:     one instance of DRAFT bound to one System Version. materialised by .draft/.
+Matrix:     the contained work plan of one System Version: one instance of
+            DRAFT, held by one holder, materialised by that holder's .draft/.
+            produced or known in full or in part. one Matrix per Version and
+            per holder.
+holder:     who holds a Matrix. authors (default): the System's own makers.
+            external: anyone else. an external Matrix never has authority
+            over the authors' one. draft-concept/EXTERNAL-SYSTEMS.md
+known:      how a Matrix item is known. an item its holder authored carries
+            nothing. an item inferred rather than authored carries its PROBE
+            status: VERIFIED, PROBABLE, TO PROBE, BLOCKED, EXCLUDED
 System:     the tracked object, any domain. synonym in DRAFT prose "a Version".
 substrate:  what the System is made of. code, build, process, organisation.
 mutation:   Matrix under revision, constant method. opened by a change at any

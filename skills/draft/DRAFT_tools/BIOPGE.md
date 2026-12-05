@@ -23,6 +23,10 @@ recognised_rows:
   Covers:   FMBOA IDs, comma-separated, or ranges "M13 to M25" inside one
             category. owed only where D1 traceability matters
   Delivers: free
+  Known:    since v0.76.0. a PROBE status when the contract is inferred, not
+            authored: owed in an external Matrix
+            (draft-concept/EXTERNAL-SYSTEMS.md), absent on an authored
+            contract
 table: vertical, two columns. first column named BIOPGE, one row = one field
 id: the heading or <details> summary above the table, [a-z0-9][a-z0-9-]*
 references:

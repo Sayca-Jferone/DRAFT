@@ -4,7 +4,6 @@
 name: Consumption
 verb: Track
 class: external
-pct: null
 content: real-use feedback
 reached_by: DRAFT_tools/CATALOGUE.md, transition D3 -> D4 (STRESS-TEST,
             default: simulated consumption before the real one)

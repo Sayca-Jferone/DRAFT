@@ -3,7 +3,7 @@ name: draft
 description: DRAFT method: 5 dimensions of any System joined by tools (FRAME, FMBOA, BIOPGE, AUDIT...). Use for requirements, contracts, building, audits, stress tests, .draft/ files, migration.
 license: Apache-2.0
 metadata:
-  version: "0.75.2"
+  version: "0.76.0"
 ---
 
 # DRAFT root index
@@ -29,9 +29,12 @@ file-models/:  # index.yaml -> REPO-LAYOUT, HEADER, STATE, PASSPORT, PENDING, BL
         replacing them, and ANY block: whether its body is a table or a
         fenced yaml mapping (BLOCK-FORMAT)
 
-draft-concept/:  # index.yaml -> PROPAGATION, SUB-SYSTEMS, MIGRATION, HERITAGE-FIDELITY
+draft-concept/:  # index.yaml -> PROPAGATION, SUB-SYSTEMS, EXTERNAL-SYSTEMS,
+                 # MIGRATION, HERITAGE-FIDELITY
   when: a change at one dimension may require re-sync at others (PROPAGATION),
-        a System has parent/child Systems (SUB-SYSTEMS), a Matrix moves
+        a System has parent/child Systems (SUB-SYSTEMS), a Matrix is held
+        by someone other than the System's authors, or material comes from
+        a System the holder does not own (EXTERNAL-SYSTEMS), a Matrix moves
         between method versions (MIGRATION)
 
 DRAFT_tools/:  # index.yaml -> CATALOGUE, PROBE, FRAME, FMBOA, SRS-FMBOA.template, BIOPGE, SIMULATE, AUDIT, STRESS-TEST, VERSION-ASCENSION

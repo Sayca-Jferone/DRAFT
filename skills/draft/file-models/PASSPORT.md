@@ -19,7 +19,8 @@ keys:
   Development: Dev-protocols, GIT-visibility, GIT-repository,
                DRAFT-description, DRAFT-version, DRAFT-created-with,
                DRAFT-license,
-               DRAFT-repository, DRAFT-configuration, Dev-tracker (optional)
+               DRAFT-repository, DRAFT-configuration, Dev-tracker (optional),
+               DRAFT-holder, DRAFT-frame, DRAFT-provenance (optional)
   Production:  Language, Package-manager, Invocation, Implementation-root,
                Entry-points
 writing:
@@ -34,6 +35,14 @@ DRAFT-configuration: what this Matrix runs. show-only names the files in play,
                      mode names the working posture. a Matrix that uses only
                      some dimensions says so here rather than leaving a reader
                      to infer it from what is missing
+DRAFT-holder: since v0.76.0. authors | external. absent -> authors. external
+              requires DRAFT-frame (the licence or terms allowing the
+              analysis, SPDX id when one exists) and DRAFT-provenance (where
+              and when the material was obtained, dated).
+              draft-concept/EXTERNAL-SYSTEMS.md
+external_System_version: an external Matrix's System-version is the version
+              the authors published (tag, release, commit), never one the
+              holder invents
 method_version_semantics: a Matrix outlives the method version that made it.
                           created-with and maintained-with are distinct.
                           DRAFT-version is maintained-with, the version the

@@ -4,15 +4,15 @@
 name: Emergence
 verb: Discover
 class: external
-pct: null
 content: raw ideas, materials, questions
 reached_by: DRAFT_tools/CATALOGUE.md. previous Version D4 (VERSION ASCENSION),
             ? -> D0 (PROBE), and any direct intake, at any time
 ```
 
 D0 is the intake plane: raw subject material, hypothetical artifacts, unfiltered
-questions. It never closes and carries no percentage (see `class: external` in
-`OVERVIEW.md`).
+questions. It never closes (see `class: external` in `OVERVIEW.md`). Material
+from a System the holder does not own enters here too, through the intake gate
+of `draft-concept/EXTERNAL-SYSTEMS.md`.
 
 ```yaml
 absolute_rule: no production without a D0 rich enough to feed a coherent D1.
