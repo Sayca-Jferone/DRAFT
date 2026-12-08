@@ -1,6 +1,6 @@
 ---
 name: stress-gate
-description: Heavy pre-commit gate for code: repeats, random campaigns, independent oracle, mutation, soak. Use on "stress-test", "bombarder de tests". Software instance of DRAFT STRESS-TEST.
+description: 'Heavy pre-commit gate for code: repeats, random campaigns, independent oracle, mutation, soak. Use on "stress-test", "bombarder de tests". Software instance of DRAFT STRESS-TEST.'
 license: Apache-2.0
 metadata:
   audience: "machine"
