@@ -31,6 +31,12 @@ had no place for.
   an external holder. One Matrix per Version **and per holder**; an external Matrix never
   has authority over the authors' one. New PASSPORT keys `DRAFT-holder`, `DRAFT-frame`,
   `DRAFT-provenance`.
+- **D2 names its three tools.** `dimensions/D2-conception.md` now names the GRAIN
+  schema (unit count unknown) before BIOPGE in `reached_by`, and SIMULATE in
+  `exit_to_D3` for contracts referencing each other. `METHOD.md` D2 process gains
+  the GRAIN schema in the gate step and SIMULATE as step 8. Clarification with no
+  change of meaning: both rules already stood in `DRAFT_tools/BIOPGE.md` and
+  `CATALOGUE.md`.
 
 ### Removed
 

@@ -610,12 +610,14 @@ reader, never a parse failure.
 #### Process
 
 1. Read `D1_SRS-FMBOA.md` in full. Each block traces to >=1 ID.
-2. Apply gate (skip / free schema / full BIOPGE).
+2. Apply gate (skip / free schema / full BIOPGE). Unit count unknown: draw the
+   GRAIN schema first (skill `grain`), its L2 table gives the count.
 3. Enumerate logical units. Ignore passive data structures.
 4. Optionally write a GLOBAL SOLUTION paragraph at the top.
 5. Write each BIOPGE block. Zero prose between blocks.
 6. Validate cross-block consistency (compatible I/O types, no orphan dependencies).
 7. Verify output: every D1 requirement covered by >=1 block.
+8. Blocks referencing each other: run SIMULATE before D3 (`DRAFT_tools/SIMULATE.md`).
 
 <details>
   <summary><strong>Click here</strong> to see D2_SLB-BIOPGE.md structure</summary>
