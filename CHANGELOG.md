@@ -15,14 +15,68 @@ built with DRAFT, see that System's own `.draft/STATE.md`.
 *The composition cycle opens here: `[DRAFT-COMPOSE]`, sibling composition, and
 `draft-compose` built as a plain reader before any protocol is specified.*
 
+## [0.76.0] - 2026-12-05
+
+Minor by exception, major in kind: DRAFT stays in 0.x. The Matrix definition widens
+and the dimension percentages go. Every existing Matrix is an authors' Matrix by
+default, so nothing it holds changes meaning. Migration
+in `skills/draft/draft-concept/MIGRATION.md`, delta 0.75.2 -> 0.76.0. First field case:
+an open-source emulator received as a zip from a third-party channel, which the method
+had no place for.
+
 ### Changed
 
+- **A Matrix is the contained work plan of one System Version**, held by one holder,
+  produced or known in full or in part. The holder is the System's authors (default) or
+  an external holder. One Matrix per Version **and per holder**; an external Matrix never
+  has authority over the authors' one. New PASSPORT keys `DRAFT-holder`, `DRAFT-frame`,
+  `DRAFT-provenance`.
 - **D2 names its three tools.** `dimensions/D2-conception.md` now names the GRAIN
   schema (unit count unknown) before BIOPGE in `reached_by`, and SIMULATE in
   `exit_to_D3` for contracts referencing each other. `METHOD.md` D2 process gains
   the GRAIN schema in the gate step and SIMULATE as step 8. Clarification with no
   change of meaning: both rules already stood in `DRAFT_tools/BIOPGE.md` and
   `CATALOGUE.md`.
+
+### Removed
+
+- **The D1-D3 percentages.** `STATE.md` loses `## Figures`; `Reserves` say what keeps an
+  internal dimension from closing; a falling percentage becomes a reopening, cascaded by
+  re-verification. An internal dimension is now "bounded, closes", read from its exit
+  gate and its entries' `STATE`. Since 0.69.0 the percentage had defined the internal
+  class; 0.73.0 removed `overall` and 0.73.1 made the figures optional, but the figures
+  themselves had stayed.
+
+### Added
+
+- **`draft-concept/EXTERNAL-SYSTEMS.md`** and `METHOD.md` `[EXTERNAL SYSTEMS]`: what the
+  authors expose and the default `Known` status of what is read from it; what an
+  external holder does per dimension (D3 read only, no ascension); the **D4 | D3
+  boundary** defining reverse engineering, crossed only under a named frame; an intake
+  gate (provenance, lawful holding, frame, exclusions, exposure, integrity); and a people
+  rule (no identity inference, no profiling).
+- **`Known`**, an optional FMBOA column and BIOPGE row carrying a PROBE status. Owed in
+  an external Matrix and on any inferred item, including in a partial authors' Matrix.
+- **PROPAGATION `external_holder`**: in an external Matrix every error is an error of
+  knowledge, never of the System.
+- `ETHICS` points to the D4 | D3 boundary.
+
+## [0.75.2] - 2026-11-23
+
+Patch by exception, minor in kind for the header rule: form only. No category,
+column, state or discipline changes. Migration in
+`skills/draft/draft-concept/MIGRATION.md`, delta 0.75.1 -> 0.75.2.
+
+### Changed
+
+- **SRS-FMBOA head in collapsed blocks.** After the header table: `Sources`,
+  `Purposes`, `Silhouette` and `Legend`, each a `<details>` block, split by `---`.
+  FRAME claims become list items (`- P1 - For: ...`), the FRAME quote lines go. The
+  Legend may add one table per optional column with fixed values. O and A summaries
+  drop the `DECISIONS :` prefix. Field use on a live D1 Matrix.
+- **`System v.` is `X.Y.Z`**, in the header and in PASSPORT `System-version`. What
+  bumps each digit is the System's own rule, never the header's. Migration in
+  `skills/draft/draft-concept/MIGRATION.md`, delta 0.75.1 -> 0.75.2.
 
 ## [0.75.1] - 2026-11-16
 

@@ -1,4 +1,5 @@
-PROPAGATION.md: cross-dimension re-sync trigger, error-driven and addition-driven tables
+PROPAGATION.md: cross-dimension re-sync trigger, error-driven and addition-driven tables, knowledge errors of an external holder
 SUB-SYSTEMS.md: parent/child Matrix nesting, disjoint subtrees, scope isolation
+EXTERNAL-SYSTEMS.md: Matrix held by an external holder, exposure and Known status, the D4 | D3 reverse-engineering boundary, intake gate, people
 MIGRATION.md: moving a Matrix between DRAFT method versions, additive discipline
 HERITAGE-FIDELITY.md: transmission guarantee across agents, canonical-repo precedence

@@ -10,6 +10,9 @@ reached_by: DRAFT_tools/CATALOGUE.md, transition D2 -> D3 (SIMULATE, then
 discipline: [translate the contract not redesign it, fix form in place,
              never refactor architecture on the fly]
 output: .draft/D3_DEVJOURNAL.md + the substrate itself
+external_holder: D3 is read only. a pointer to the published substrate, or a
+                 reconstruction marked hypothetical. no fix, no build:
+                 draft-concept/EXTERNAL-SYSTEMS.md
 error_classification:
   formal:   defect in HOW the contract is expressed. typo, wrong cast, local step
             order slip. what the unit does is unaffected -> fix in place, stay D3

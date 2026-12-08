@@ -60,9 +60,14 @@ output: three candidate lists (D1, D2, D3) + contradictions. then steps 1-7
 
 ```yaml
 form:    DRAFT_tools/SRS-FMBOA.template.md, copied as-is. ASCII only
-header:  the HEADER.md table, then FRAME quote lines (Purpose, Silhouette)
+header:  the HEADER.md table, then collapsed blocks split by "---": Sources
+         (one list item per citation prefix), Purposes and Silhouette
+         (FRAME claims, one list item each), Legend
 sections: one <details> per category, its summary carries the category
-         description. O stays open, legend collapsed. nothing hidden from a grep
+         description. O stays open, every other block collapsed. nothing
+         hidden from a grep
+legend:  states first. a file declaring optional columns with fixed values
+         (Target, Kind...) adds one table per column to the Legend
 columns:
   core:     ID, STATE, ITEM, Verify, Dev, Test, Source. always, in this order,
             in every category table
@@ -76,7 +81,12 @@ columns:
   Source:   origin: page, section, or derivation. links the entry to D0
   optional: declared by the file, kept verbatim by a reader, inserted between
             Test and Source, never reordering the core (Decision, Reasoning,
-            Kind, Pts, Path, Provenance...)
+            Kind, Pts, Path, Provenance, Known...)
+  Known:    since v0.76.0. how the entry is known, a PROBE status (VERIFIED,
+            PROBABLE, TO PROBE, BLOCKED, EXCLUDED). empty on an entry its
+            holder authored. owed on every entry of an external Matrix, and
+            on every inferred entry of an authors' one
+            (draft-concept/EXTERNAL-SYSTEMS.md). its values go in the Legend
 no_cost_flag: no "!" column. fatal is what M means: a non-fatal M row is a
             misfiled B. contested is what A means: the contested row cites
             its A id in Source
@@ -90,8 +100,8 @@ blockers:  optional last section. one row per open O or A, what it blocks,
            who decides, by when. order = decision order
 derived_rule: exception lists, counts, D2/D3 coverage are derived, so never
               written. a stored projection drifts.
-forbidden: deriving a dimension percentage by counting markers. a dimension
-           figure stays authored.
+no_figure: no dimension percentage, authored or derived (removed in v0.76.0).
+           where D1 stands is read from its exit gate and the STATE column.
 ```
 
 ```markdown

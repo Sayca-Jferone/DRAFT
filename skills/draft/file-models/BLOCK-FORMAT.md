@@ -46,16 +46,17 @@ passport:
   recognised: [System-description, System-authors, System-stack,
                Dev-protocols, Dev-tracker, GIT-visibility, GIT-repository,
                DRAFT-version, DRAFT-created-with, DRAFT-license, DRAFT-repository,
-               DRAFT-configuration, Language, Package-manager, Invocation,
+               DRAFT-configuration, DRAFT-holder, DRAFT-frame,
+               DRAFT-provenance, Language, Package-manager, Invocation,
                Implementation-root, Entry-points]
   keys:       kebab-case. a key carrying a space does not survive a yaml
                reader
   lists:      bracketed inline sequences, e.g. ["C++23", "CMake"]
 state:
-  mandatory:  [D1, D2, D3]         # integers 0-100, authored
-  D0_D4:      no row. external dimensions carry no figure
   recognised: [updated]
-  RESERVES:   what holds each figure below 100, keyed by dimension
+  figures:    none since v0.76.0. no dimension carries a percentage
+  RESERVES:   what keeps each internal dimension from closing, keyed by
+              dimension
   PROPAGATION: cross-dimension effects, keyed by date
   SESSIONS:   what each session changed, keyed by date
 ```
@@ -64,11 +65,12 @@ state:
 
 ```yaml
 rule:     never written. counts, exception lists, coverage, D2/D3
-          propagation, BIOPGE gate, overall. the reader computes them on read
+          propagation, BIOPGE gate, how complete a dimension is. the reader
+          computes them on read
 why:      a stored projection drifts from its source. measured in the
           Inception Matrix: 12 dashboard rows out of 17 disagreed with their
           source at the third conformity pass
-authored: dimension percentages, decisions, reasons, per-entry observations
+authored: decisions, reasons, per-entry observations
           (FMBOA Dev/Test). written once, in one block
 ```
 
@@ -81,7 +83,7 @@ authored: dimension percentages, decisions, reasons, per-entry observations
 System-name: tree_nity
 System-type: software
 System-stack: ["C++23", "CMake"]
-System-version: 2.0
+System-version: 2.0.0
 System-license: No
 ```
 ````

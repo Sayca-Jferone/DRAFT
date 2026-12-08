@@ -17,7 +17,7 @@
 </p>
 
 <p align="center">
-  <a href="CHANGELOG.md"><img alt="version" src="https://img.shields.io/badge/DRAFT-v0.75.1-4A6CF7?labelColor=0A0D12"></a>
+  <a href="CHANGELOG.md"><img alt="version" src="https://img.shields.io/badge/DRAFT-v0.76.0-4A6CF7?labelColor=0A0D12"></a>
   <a href="skills/grain/SKILL.md"><img alt="grain version" src="https://img.shields.io/badge/GRAIN-v1.2.0-4A6CF7?labelColor=0A0D12"></a>
   <a href="skills/draft/SKILL.md"><img alt="agent skill" src="https://img.shields.io/badge/agent%20skill-SKILL.md-4A6CF7?labelColor=0A0D12"></a>
   <a href="LICENSE"><img alt="Apache 2.0 for code" src="https://img.shields.io/badge/code_license-Apache%202.0-4A6CF7?labelColor=0A0D12"></a>
@@ -33,7 +33,7 @@
 </p>
 
 > **News**
-> - [YYYY/MM] **DRAFT v0.75.1**: <one line from CHANGELOG.md>
+> - [2026/12] **DRAFT v0.76.0**: a Matrix is held by the System's authors or by an external holder, and the dimension percentages are gone.
 > - [2026/11] **GRAIN v1.2.0**: rulings validated, GRAIN is standalone and GER consumes it as its zoom steps.
 > - Every release is archived: a Matrix written under an older version is read with that version. See [CHANGELOG.md](CHANGELOG.md).
 
@@ -345,7 +345,7 @@ If DRAFT is useful to your work, cite it with [`CITATION.cff`](CITATION.cff), or
   title   = {DRAFT Framework: Discover, Register, Articulate, Fabricate, Track},
   author  = {FERONE, Sayca Jason},
   year    = {2026},
-  version = {0.75.1},
+  version = {0.76.0},
   url     = {https://github.com/Sayca-Jferone/DRAFT}
 }
 ```

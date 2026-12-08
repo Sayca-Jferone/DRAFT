@@ -4,7 +4,7 @@
 contract_surface: .draft/          # flat since v0.75.1, one level deep
 .draft/:
   PASSPORT.md:      static identity, true for the whole Version
-  STATE.md:         living dashboard, 5-axis progression
+  STATE.md:         living dashboard: reserves, propagation, sessions
   PENDING.md:       decided-but-not-done + open-and-owed-a-decision
   D0_IDEATION.md:   D0 journal, raw material
   D1_SRS-FMBOA.md:  D1, the rules
@@ -78,6 +78,10 @@ rule_version_carrier: folder (v1/, v2/), git branch, or none for a single living
     in PASSPORT, never mix two in one repository.
 rule_nesting: a .draft/ never contains another .draft/. child Systems sit in
     disjoint sibling subtrees.
+rule_one_per_holder: since v0.76.0. one Matrix per Version AND per holder.
+    the authors' Matrix sits in the System's repository. an external Matrix
+    sits in its holder's own repository, never in the System's, and its
+    PASSPORT declares DRAFT-holder: external.
 ```
 
 ## Earlier layouts
