@@ -1,0 +1,19 @@
+# SPDX-FileCopyrightText: 2026 Sayca Jason FERONE <legal@saycalabs.com>
+# SPDX-License-Identifier: Apache-2.0
+name: lint
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  lint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check SPDX headers and public skills
+        run: make lint
