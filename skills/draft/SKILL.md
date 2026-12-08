@@ -77,7 +77,7 @@ never:
       grain): D1 nothing below G3, D2 nothing below G4, D3 no G3 or G4 inside
       the substrate. above its anchor a dimension holds only its frame or a
       projection with no authority. D0 and D4 accept every grain, raw.
-      DRAFT_tools/CATALOGUE.md `Relevance`
+      DRAFT_tools/CATALOGUE.md `Board`
 applies_to: human, artificial, any agent type.
 ```
 

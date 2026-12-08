@@ -82,7 +82,7 @@ page order = grain order, top is the fastest read
 
 ### USE 3 - DRAFT traversal
 
-GRAIN is the focal of DRAFT tools: G span per tool in DRAFT `DRAFT_tools/CATALOGUE.md`.
+GRAIN is the focal of DRAFT tools: footprint per tool (cells read, written, judged) in DRAFT `DRAFT_tools/CATALOGUE.md`.
 Ceiling per dimension: D0 not ruled (never interpolate), D1 G3, D2 G4, D3 G5 (runs G6), D4 G6.
 
 1. Place each artefact at its G. Gaps = rungs with no artefact.

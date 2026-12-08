@@ -15,6 +15,14 @@ built with DRAFT, see that System's own `.draft/STATE.md`.
 *The composition cycle opens here: `[DRAFT-COMPOSE]`, sibling composition, and
 `draft-compose` built as a plain reader before any protocol is specified.*
 
+### Changed
+
+- **CATALOGUE is a DRAFT x GRAIN board.** `DRAFT_tools/CATALOGUE.md` marks what each
+  cell holds (anchor, frame, projection, raw intake, out of place), then gives each
+  tool its footprint: the cells it reads, writes and judges. A transition is a
+  footprint on two dimensions, not a place. HARD_RULE 11 now cites `Board`.
+  Version impact declared: patch, to confirm by the owner.
+
 ## [0.76.0] - 2026-12-05
 
 Minor by exception, major in kind: DRAFT stays in 0.x. The Matrix definition widens
