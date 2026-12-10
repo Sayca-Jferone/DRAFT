@@ -22,8 +22,8 @@ one_rung_one_diagram: a rung needing three diagrams is three rungs, or the
 load_bearing: each rung from G2 down carries one sentence that, deleted, makes
        the rung decorative. written before the diagram.
        e.g. "the prisoner never acts, it only asks"
-diagram: ASCII in a fenced block. readable by cat, grep, a diff, an agent with
-       no renderer. mermaid only for temporal sequences where ASCII collapses
+diagram: Mermaid, written to a .md file the reader opens in preview. never
+       ASCII geometry for structure
 vocabulary: concrete nouns in the ladder (prisoner, warden, the wire), real
        identifiers in the source. correspondence obvious, never spelled out
 last_rung: G4/G5 decays into a worksite. group coarsely, never enumerate
