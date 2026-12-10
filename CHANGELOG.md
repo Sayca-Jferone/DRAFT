@@ -22,6 +22,10 @@ built with DRAFT, see that System's own `.draft/STATE.md`.
   tool its footprint: the cells it reads, writes and judges. A transition is a
   footprint on two dimensions, not a place. HARD_RULE 11 now cites `Board`.
   Version impact declared: patch, to confirm by the owner.
+- **GRAIN ladder diagrams are Mermaid.** `skills/grain/references/ladder.md`: a rung's
+  diagram is Mermaid in a .md file opened in preview, never ASCII geometry for
+  structure. ASCII read poorly for the owner. Version impact declared: patch, to
+  confirm by the owner.
 
 ## [0.76.0] - 2026-12-05
 
