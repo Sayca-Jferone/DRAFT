@@ -24,7 +24,8 @@ Contributing to DRAFT without knowing DRAFT produces noise. Minimum reading:
 1. [`METHOD.md`](../METHOD.md) - the full method, in particular `[OVERVIEW]`,
    `[PROPAGATION]` and `[HARD_RULES]`
 2. [`CLA.md`](CLA.md) - what you grant by submitting
-3. [`AI-skills/`](../AI-skills/) - the condensed operational form of the method
+3. [`skills/`](../skills/) - the condensed operational form of the method (past
+   versions archived in [`AI-skills/`](../AI-skills/))
 
 ---
 
@@ -68,7 +69,7 @@ DRAFT accepts several natures of contribution, each with its own bar.
 | Type | What it is | Bar |
 | --- | --- | --- |
 | **Method amendment** | Change to the Matrix itself: dimensions, FMBOA, BIOPGE, propagation, hard rules | Highest. Issue mandatory. Must justify why the current form is insufficient, not merely different. |
-| **AI-skill** | New or updated skill in [`AI-skills/`](../AI-skills/) | High. Must be faithful to the METHOD.md version it claims, and must not silently fork the method. |
+| **AI-skill** | New or updated skill in [`skills/`](../skills/) | High. Must be faithful to the METHOD.md version it claims, and must not silently fork the method. |
 | **Usage example** | Worked example of a System injected into the Matrix | Medium. Must be a real case, not a toy. Must show at least two dimensions. |
 | **Terrain feedback (D4)** | Field report: where the method held, where it broke | Open. This is the most valuable contribution type and the least formal. Open an issue, no PR needed. |
 | **Documentation / clarity** | Rewording, structure, readability of existing content | Medium. Must not change meaning. If it changes meaning, it is a method amendment. |
@@ -129,8 +130,9 @@ DRAFT is versioned `vX.Y.Z` (currently `v0.76.0`).
 
 - **Do not bump the version in your PR.** Declare the version impact in the DRAFT
   declaration block; the owner performs the bump and the release.
-- An AI-skill file is named after the version it tracks
-  (`AI-skills/DRAFT-v0-68-0.md`). A skill targeting a new version comes with the method
+- A skill lives in `skills/<name>/`, its directory name fixed (Agent Skills spec:
+  `name` equals the directory); past versions are archived as
+  `AI-skills/draft-v<X>-<Y>-<Z>/`. A skill targeting a new version comes with the method
   change, not before it.
 
 ### SPDX

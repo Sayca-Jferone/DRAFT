@@ -5,13 +5,13 @@
 ## Current scope
 
 At the present Version (`v0.69.0`), this repository's D3 (Incarnation) is entirely
-documentary: `METHOD.md`, `AI-skills/`, and the governance files in `.github/`.
+documentary: `METHOD.md`, `skills/` (archives in `AI-skills/`), and the governance files in `.github/`.
 There is **no executable substrate** here - no runtime, no build, no dependency tree to
 attack in the conventional sense.
 
 This does not make the repository risk-free. In scope today:
 
-- **AI-skill manipulation.** An [`AI-skills/`](../AI-skills/) file is a prompt injected into
+- **AI-skill manipulation.** A [`skills/`](../skills/) file is a prompt injected into
   an agent's context. A crafted issue, PR, or upstream content could attempt to make an
   AI-skill instruct an agent to bypass its own safety guardrails, exfiltrate data, or act
   outside a scope the user granted it. This is a prompt-injection / jailbreak vector

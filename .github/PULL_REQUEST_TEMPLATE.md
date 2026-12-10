@@ -8,7 +8,7 @@
 
 - [ ] Method amendment (Matrix / FMBOA / BIOPGE / propagation / hard rules)
 - [ ] Ambiguity resolution (closes an A-XX raised in an issue)
-- [ ] AI-skill (new or updated file in `AI-skills/`)
+- [ ] AI-skill (new or updated file in `skills/`)
 - [ ] Usage example
 - [ ] Documentation / clarity (no change of meaning)
 - [ ] Translation

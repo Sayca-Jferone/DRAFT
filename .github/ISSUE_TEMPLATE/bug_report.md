@@ -12,7 +12,7 @@ assignees: sayca-jferone
 
 ## Where
 
-- File: <!-- e.g. METHOD.md, AI-skills/DRAFT-v0-68-0.md -->
+- File: <!-- e.g. METHOD.md, skills/draft/SKILL.md -->
 - Section / dimension: <!-- e.g. [PROPAGATION], D2 -->
 - Version: <!-- e.g. v0.68.0 -->
 
