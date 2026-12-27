@@ -270,7 +270,9 @@ Rien de ce qu'un agent renvoie n'est enregistré avant relecture par l'auteur : 
 délégation mesurée, six unités rendues avec des tests au vert contenaient encore six
 défauts, dont aucun n'avait été signalé par l'agent lui-même.
 
-**Attribution.** Chaque commit est signé par l'auteur. Cinq commits du 2026-09-26
+**Attribution.** Chaque modification est relue et fusionnée par l'auteur. Depuis le
+2026-12-27, un commit préparé par un agent peut porter le nom de cet agent comme auteur
+git. Cinq commits du 2026-09-26
 portent une mention `Co-Authored-By: Claude`, antérieure à cette déclaration qui a
 remplacé ces mentions ; ils sont conservés tels quels plutôt que de réécrire un
 historique public. Une exécution faite par un agent sans relecture humaine serait

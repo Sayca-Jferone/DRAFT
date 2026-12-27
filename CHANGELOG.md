@@ -36,7 +36,8 @@ built with DRAFT, see that System's own `.draft/STATE.md`.
 ### Added
 
 - `scripts/check_docs.py`, run by `make lint`: internal links must resolve and every
-  version stamp must match `skills/draft/version`. Version impact declared: none.
+  version stamp must match `skills/draft/version`. Links with a title are read too.
+  Version impact declared: none.
 
 ## [0.76.0] - 2026-12-05
 

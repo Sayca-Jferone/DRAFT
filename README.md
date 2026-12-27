@@ -330,8 +330,9 @@ returns is recorded before the author has reviewed it: on a measured delegation,
 units returned with passing tests still held six defects, none flagged by the agent
 itself.
 
-**Attribution.** Every commit is authored by the author. Five commits of 2026-09-26
-carry a `Co-Authored-By: Claude` trailer, from before this declaration replaced
+**Attribution.** Every change is reviewed and merged by the author. Since 2026-12-27, a
+commit prepared by an agent can carry the agent's name as its git author. Five commits
+of 2026-09-26 carry a `Co-Authored-By: Claude` trailer, from before this declaration replaced
 trailers; they are kept as they are rather than rewriting public history. A run made
 by an agent with no human review would be signed by that agent.
 
