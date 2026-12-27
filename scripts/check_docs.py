@@ -18,7 +18,10 @@ from urllib.parse import unquote
 ROOT = Path(__file__).resolve().parent.parent
 SKIPPED = {".git", "AI-skills", "dist"}
 FENCE_RE = re.compile(r"^```.*?^```", re.S | re.M)
-LINK_RE = re.compile(r"\]\(([^)\s]+)\)|(?:href|src)=\"([^\"]+)\"")
+TITLE = r"(?:\s+(?:\"[^\"]*\"|'[^']*'|\([^)]*\)))?"
+LINK_RE = re.compile(
+    rf"\]\(([^)\s]+){TITLE}\s*\)|(?:href|src)=\"([^\"]+)\""
+)
 EXTERNAL_RE = re.compile(r"[a-z][a-z0-9+.-]*:", re.IGNORECASE)
 NUMBER = r"(\d+\.\d+\.\d+)"
 BADGE = rf"badge/DRAFT-v{NUMBER}-"
