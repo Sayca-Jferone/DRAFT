@@ -11,8 +11,7 @@
 <p align="center">
   <a href="CHANGELOG.md"><img alt="version" src="https://img.shields.io/badge/DRAFT-v0.76.0-4A6CF7?labelColor=0A0D12"></a>
   <a href="skills/draft/SKILL.md"><img alt="skill pour agent" src="https://img.shields.io/badge/agent%20skill-SKILL.md-4A6CF7?labelColor=0A0D12"></a>
-  <a href="LICENSE"><img alt="Apache 2.0 pour le code" src="https://img.shields.io/badge/code_license-Apache%202.0-4A6CF7?labelColor=0A0D12"></a>
-  <a href="LICENSE"><img alt="CC BY 4.0 pour la documentation" src="https://img.shields.io/badge/docs_license-CC%20BY%204.0-4A6CF7?labelColor=0A0D12"></a>
+  <a href="LICENSE"><img alt="licence Apache 2.0" src="https://img.shields.io/badge/license-Apache%202.0-4A6CF7?labelColor=0A0D12"></a>
 </p>
 
 <h2 align="center" id="en-une-minute">En une minute</h2>
@@ -123,7 +122,7 @@ Facultatif, pour le logiciel : le plugin `draft-instances` (ou `stress-gate.zip`
 
 > [!NOTE]
 > Chaque version est archivée. Un projet écrit sous une version antérieure se lit avec
-> cette version : rien de ce que vous avez écrit n'expire. Les versions jusqu'à 0.73.1
+> cette version : rien de ce que vous avez écrit n'expire. Les versions passées
 > sont aussi conservées dans [`AI-skills/`](AI-skills/).
 
 ### Quoi demander à votre IA
@@ -281,12 +280,10 @@ signée par cet agent.
 
 Auteur : Sayca Jason FERONE (`@sayca-jferone`), sous la signature **Sayca Labs**.
 
-Code et skills : `Apache 2.0`. Documentation : `CC BY 4.0`.
+Tout le dépôt, code, skills et documentation : `Apache 2.0`.
 
 Voir [`LICENSE`](LICENSE) et [`NOTICE`](NOTICE). Pour citer DRAFT : [`CITATION.cff`](CITATION.cff).
 
 > SPDX-FileCopyrightText: 2026 Sayca Jason FERONE <legal@saycalabs.com>
 >
 > SPDX-License-Identifier: Apache-2.0
->
-> DOCS-License-Identifier: CC BY 4.0

@@ -1,6 +1,6 @@
 # Contributing to DRAFT
 
-> Version: `DRAFT v0.69.0` | 2026-07-29
+> Version: `DRAFT v0.76.0` | 2026-12-05
 
 > Licence: `Apache 2.0` | Open-Source - see [`LICENSE`](../LICENSE)
 

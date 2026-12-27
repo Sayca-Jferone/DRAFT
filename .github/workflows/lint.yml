@@ -15,5 +15,5 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Check SPDX headers and public skills
+      - name: Check SPDX headers, public skills, links and versions
         run: make lint

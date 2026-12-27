@@ -64,9 +64,9 @@ links:
 	@$(PIPX) run --spec lychee-bin lychee $(MD_FILES) 2>/dev/null || \
 		( $(call ensure_npx) && npx --yes lychee $(MD_FILES) )
 
-## Run all checks (license, skills gate)
+## Run all checks (license, skills gate, internal links, versions)
 .PHONY: lint
-lint: license bundle-check
+lint: license bundle-check docs-check
 	@echo "All lint targets completed."
 
 ## Run every check, including external link validation
@@ -82,6 +82,11 @@ bundle:
 .PHONY: bundle-check
 bundle-check:
 	python3 -I scripts/bundle.py --check
+
+## Check internal links and that every version stamp agrees
+.PHONY: docs-check
+docs-check:
+	python3 -I scripts/check_docs.py
 
 ## Remove local tool caches created by this Makefile (pipx/npx keep their own global cache; nothing to remove here)
 .PHONY: clean
