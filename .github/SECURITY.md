@@ -4,12 +4,19 @@
 
 ## Current scope
 
-At the present Version (`v0.69.0`), this repository's D3 (Incarnation) is entirely
-documentary: `METHOD.md`, `skills/` (archives in `AI-skills/`), and the governance files in `.github/`.
-There is **no executable substrate** here - no runtime, no build, no dependency tree to
-attack in the conventional sense.
+This repository is mostly text: `METHOD.md`, `skills/` (archives in `AI-skills/`), and the
+governance files in `.github/`. It also holds a small executable part, used only to maintain
+and publish that text:
 
-This does not make the repository risk-free. In scope today:
+- `scripts/`: Python scripts, standard library only. They check the repository and build
+  the release bundles.
+- `Makefile`: runs those scripts. `make links` downloads the `lychee` link checker.
+- `.github/workflows/lint.yml`: runs `make lint` on each pull request and on `main`, with
+  read-only permissions.
+
+Nothing here runs as a service, and using the method needs none of these scripts.
+
+In scope today:
 
 - **AI-skill manipulation.** A [`skills/`](../skills/) file is a prompt injected into
   an agent's context. A crafted issue, PR, or upstream content could attempt to make an
@@ -18,21 +25,20 @@ This does not make the repository risk-free. In scope today:
   introduced through the method's own operational form, and it is treated as a security
   issue, not a method disagreement.
 - **Leaked credentials or private data** accidentally committed to the repository.
-- **Supply-chain concerns**, if any tooling, CI, or dependency is introduced in the
-  future. None exists at present.
+- **Build and check scripts.** Any way to make the scripts, the `Makefile` or the workflow
+  run unintended code, or to alter a release bundle.
+- **Supply-chain concerns** in the few outside pieces: the GitHub Actions used by the
+  workflow, and `lychee` when `make links` is run.
 
 Out of scope: disagreements about where the [`METHOD.md`](../METHOD.md) `[ETHICS]` clause
 draws the line, or about the [HARD_RULES] themselves - open a normal issue for those, per
 [`SUPPORT.md`](SUPPORT.md).
 
-## Scope will expand with D3
+## When the scope changes
 
-The moment this repository (or a System built on top of it) carries an executable
-substrate - source code, a CLI, a build pipeline - standard software vulnerability
-classes enter scope: injection, deserialization, dependency vulnerabilities, and so on.
-This file will be revised at that point, following the [`METHOD.md`](../METHOD.md)
-`[PROPAGATION]` rule: a change to D3's nature triggers a re-check of this policy. Until
-then, the scope above is exhaustive, not illustrative.
+A change to what this repository executes triggers a re-check of this policy, following the
+[`METHOD.md`](../METHOD.md) `[PROPAGATION]` rule. Until then, the scope above is
+exhaustive, not illustrative.
 
 ## Reporting a vulnerability
 
@@ -76,4 +82,4 @@ published before discussing the issue publicly. There is no bug bounty program.
 
 > SPDX-FileComment: Responsible disclosure process for the DRAFT project.
 
-> SPDX-FileNotice: Scope is documentary at v0.69.0 and will expand when D3 gains an executable substrate.
+> SPDX-FileNotice: Scope covers the text, the scripts that maintain it, and the workflow.

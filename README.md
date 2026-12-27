@@ -20,8 +20,7 @@
   <a href="CHANGELOG.md"><img alt="version" src="https://img.shields.io/badge/DRAFT-v0.76.0-4A6CF7?labelColor=0A0D12"></a>
   <a href="skills/grain/SKILL.md"><img alt="grain version" src="https://img.shields.io/badge/GRAIN-v1.2.0-4A6CF7?labelColor=0A0D12"></a>
   <a href="skills/draft/SKILL.md"><img alt="agent skill" src="https://img.shields.io/badge/agent%20skill-SKILL.md-4A6CF7?labelColor=0A0D12"></a>
-  <a href="LICENSE"><img alt="Apache 2.0 for code" src="https://img.shields.io/badge/code_license-Apache%202.0-4A6CF7?labelColor=0A0D12"></a>
-  <a href="LICENSE"><img alt="CC BY 4.0 for docs" src="https://img.shields.io/badge/docs_license-CC%20BY%204.0-4A6CF7?labelColor=0A0D12"></a>
+  <a href="LICENSE"><img alt="Apache 2.0 license" src="https://img.shields.io/badge/license-Apache%202.0-4A6CF7?labelColor=0A0D12"></a>
 </p>
 
 <p align="center">
@@ -219,7 +218,7 @@ Details and what is deliberately not claimed: [`METHOD.md`](METHOD.md), section 
 Optional, for software work: the `draft-instances` plugin (or `stress-gate.zip` and
 `api-probe.zip`) gives code-specific versions of STRESS-TEST and PROBE.
 
-Versions up to 0.73.1 are also kept in [`AI-skills/`](AI-skills/).
+Past versions are also kept in [`AI-skills/`](AI-skills/).
 
 </details>
 
@@ -354,11 +353,9 @@ If DRAFT is useful to your work, cite it with [`CITATION.cff`](CITATION.cff), or
 
 Author: Sayca Jason FERONE (`@sayca-jferone`) under **Sayca Labs** signature.
 
-Code and skills: `Apache 2.0`. Docs: `CC BY 4.0`.
+Everything in this repository, code, skills and documentation: `Apache 2.0`.
 See [`LICENSE`](LICENSE) and [`NOTICE`](NOTICE).
 
 > SPDX-FileCopyrightText: 2026 Sayca Jason FERONE <legal@saycalabs.com>
 >
 > SPDX-License-Identifier: Apache-2.0
->
-> DOCS-License-Identifier: CC BY 4.0

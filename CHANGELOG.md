@@ -26,6 +26,17 @@ built with DRAFT, see that System's own `.draft/STATE.md`.
   diagram is Mermaid in a .md file opened in preview, never ASCII geometry for
   structure. ASCII read poorly for the owner. Version impact declared: patch, to
   confirm by the owner.
+- **One license for the whole repository: Apache 2.0.** The READMEs announced CC BY 4.0
+  for the documentation while `METHOD.md`, `LICENSE` and every SPDX header said Apache
+  2.0. Apache 2.0 names documentation source in its own definitions, so it covers the
+  text too. Version impact declared: none.
+- **`SECURITY.md` describes the current repository**, scripts and workflow included.
+  Version impact declared: none.
+
+### Added
+
+- `scripts/check_docs.py`, run by `make lint`: internal links must resolve and every
+  version stamp must match `skills/draft/version`. Version impact declared: none.
 
 ## [0.76.0] - 2026-12-05
 
